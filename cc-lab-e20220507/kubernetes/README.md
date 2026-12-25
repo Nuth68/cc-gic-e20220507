@@ -2,10 +2,10 @@
 
 Copy this template to `cc-lab-YOUR_ID/kubernetes/README.md` in your own repository. Follow [the instructions](kubernetes-instruction.md). Put your screenshots in `kubernetes/images/`, your application files in `kubernetes/app/` and your YAML files in `kubernetes/k8s/`.
 
-- **Student name:**
-- **Student ID:**
-- **Learner Lab user name:**
-- **Date completed:**
+- **Student name: PRAVE  Vinuth**
+- **Student ID: e20220507**
+- **Learner Lab user name: voclabs/user5622990=PRAVE_VINUTH**
+- **Date completed: Friday 25 Dec**
 
 ---
 
