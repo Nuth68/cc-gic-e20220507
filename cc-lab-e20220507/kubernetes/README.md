@@ -93,8 +93,8 @@ One AI suggestion was to check the Deployment's `replicas` field instead of assu
 
 ## Clean up
 
-- [x] Application deleted with `kubectl delete -f k8s/`, and the load balancer is gone.
-- [x] Node group `tickets-nodes` deleted, then cluster `tickets-eks` deleted.
-- [x] ECR repository `tickets-web` deleted.
-- [x] No EC2 instance is running.
-- [x] Local application deleted and the Docker Desktop cluster stopped.
+- [✓] Application deleted with `kubectl delete -f k8s/`, and the load balancer is gone.
+- [✓] Node group `tickets-nodes` deleted, then cluster `tickets-eks` deleted.
+- [✓] ECR repository `tickets-web` deleted.
+- [✓] No EC2 instance is running.
+- [✓] Local application deleted and the Docker Desktop cluster stopped.
